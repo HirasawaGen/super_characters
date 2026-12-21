@@ -1,0 +1,13 @@
+<!-- ================================================================
+     super_characters：负八面骰（Negative D8）
+     主动道具（副手/口袋主动）。使用后丢弃所有主动道具（含自身），
+     再用最近获得的被动道具补齐；上限默认 8，拥有长子名分时 12。
+     图标为八面骰（D8）反色。
+================================================================ -->
+<items gfxroot="gfx/items/" version="1">
+  <active name="NEGATIVE_D8"
+          description="Drop all active items and top up with recent passives"
+          gfx="collectibles_super_isaac_negative_d8.png"
+          chargetype="normal"
+          maxcharges="6" />
+</items>

@@ -1,0 +1,8 @@
+<pocketitems>
+	<card type="tarot" hud="Dr Fetus Card" description="Bombs away" name="Dr Fetus Card" mimiccharge="6" pickup="1" hidden="true" />
+	<card type="tarot" hud="Blue Fire Card" description="Azure blaze" name="Blue Fire Card" mimiccharge="6" pickup="1" hidden="true" />
+	<card type="tarot" hud="Red Fire Card" description="Crimson blaze" name="Red Fire Card" mimiccharge="6" pickup="1" hidden="true" />
+	<card type="tarot" hud="Eraser Card" description="Erase" name="Eraser Card" mimiccharge="6" pickup="1" hidden="true" />
+	<card type="tarot" hud="Rapid Fire Card" description="Speedy shots" name="Rapid Fire Card" mimiccharge="6" pickup="1" hidden="true" />
+	<card type="tarot" hud="Eight Way Card" description="Fire in all directions" name="Eight Way Card" mimiccharge="6" pickup="1" hidden="true" />
+</pocketitems>

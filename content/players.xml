@@ -1,0 +1,27 @@
+<players root="gfx/characters/costumes/"
+         portraitroot="gfx/ui/boss/"
+         nameimageroot="gfx/ui/boss/"
+         bigportraitroot="gfx/ui/stage/">
+	<player name="super_isaac"
+	        skin="Character_001_Isaac.png"
+	        hp="6"
+	        bombs="1"
+	        nameimage="PlayerName_01_Isaac.png"
+	        portrait="PlayerPortrait_01_Isaac.png"
+	        bigportrait="PlayerPortraitBig_01_Isaac.png"
+	        skinColor="-1"
+	        canShoot="true"
+	        birthright="..." />
+	<player name="super_cain"
+	        skin="Character_003_Cain.png"
+	        costume="8"
+	        hp="4"
+	        keys="1"
+	        items="451,454"
+	        nameimage="PlayerName_03_Cain.png"
+	        portrait="PlayerPortrait_03_Cain.png"
+	        bigportrait="PlayerPortraitBig_03_Cain.png"
+	        skinColor="-1"
+	        canShoot="true"
+	        birthright="..." />
+</players>
